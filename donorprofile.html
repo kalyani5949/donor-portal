@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor Profile </title>
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/> 
+
+</head>
+<body>
+    
+ <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="images/logo.png" alt="logo">
+      </div>
+
+      <nav class="nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="blood.html">Looking For Blood</a>
+        <a href="organ.html">Organ Donation</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="search-login">
+        <div class="search-box">
+          <input type="text" placeholder="Search...">
+          <button class="icon-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+        <button class="icon-btn user-btn" onclick="window.location.href='login.html'">
+          <i class="fa-solid fa-user"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+
+   <div class="donor-container">
+    <div class="form-section">
+      <h1 class="form-title">Donor Profile</h1>
+      <p class="form-instruction">
+        Please Enter Your Details</p>
+        <span class="sub-instruction">
+         <p> The Email And Password Used To Create A Donor Profile For This App Will Also Automatically Become Your Website Appointment Login
+        </span>
+      </p>
+
+      <form class="donor-form">
+        <label>Email</label>
+        <input type="email" required />
+
+        <button type="button" class="btn-red">Send Verification Code</button>
+
+        <label>New Password</label>
+        <input type="password" required />
+
+        <label>Confirm New Password</label>
+        <input type="password" required />
+
+        <label>First Name</label>
+        <input type="text" required />
+
+        <label>Last Name</label>
+        <input type="text" required />
+
+        <label>Date Of Birth (DD/MM/YYYY)</label>
+        <input type="text" required />
+
+        <button type="submit" class="btn-red">Create Profile</button>
+      </form>
+    </div>
+
+    <div class="image-section">
+      <img src="images/heart.png" alt="Your Blood Saves Lives" />
+      <p class="image-caption">YOUR BLOOD SAVES LIVES</p>
+    </div>
+  </div>
+
+
+   
+  <footer class="footer">
+  <div class="footer-content">
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Looking for Blood</li>
+        <li>Blood Availability</li>
+        <li>Blood Bank Directory</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li>Want to Donate Blood</li>
+        <li>Blood Donation Camps</li>
+        <li>Donor Login</li>
+        <li>About Blood Donation</li>
+        <li>Register VBD Camp</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Other Links</h4>
+      <ul>
+        <li>Blood Bank Login</li>
+        <li>Add your Blood Bank</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Contact Info</h4>
+      <p><i class="fa-solid fa-location-dot"></i> 8-2-686/DR/9, Banjara Hills, Hyderabad,<br> Telangana 500034</p>
+      <p><i class="fa-solid fa-phone"></i> +91-869<br> -011-0011</p>
+      <p><i class="fa-solid fa-envelope"></i> bookingorgans@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2008–2025 Organs booking service. All Rights Reserved</p>
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
